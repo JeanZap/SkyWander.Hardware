@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+ferramentas/
+saida/rota/
+saida/*.log
+saida/drc-completo.json
+saida/*.kicad_prl
